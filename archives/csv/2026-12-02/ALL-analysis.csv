@@ -1,0 +1,84 @@
+﻿국가,순위,단어,기사 수,순위 변동,신규,급부상,관련 검색량 합,관련 트렌드,분석기,기사 총수,원본 수집 UTC
+KR,1,일본,5,,True,True,10500,대한민국 u-17 축구 국가대표팀 / 일본,kiwi,78,2026-12-02T05:43:35Z
+KR,2,주식,4,,True,True,57000,워렌버핏 / 박진영 / 주주,kiwi,78,2026-12-02T05:43:35Z
+KR,3,박진영,4,,True,True,15000,김유정 / 박진영,kiwi,78,2026-12-02T05:43:35Z
+KR,4,참가,4,,True,True,1000,일본 / 탁구,kiwi,78,2026-12-02T05:43:35Z
+KR,5,별세,3,,True,True,60000,워렌버핏 / 마이클 케인,kiwi,78,2026-12-02T05:43:35Z
+KR,6,사망,3,,True,True,15000,마이클 케인 / 영동고속도로,kiwi,78,2026-12-02T05:43:35Z
+KR,7,투자,3,,True,True,52000,워렌버핏 / 주주,kiwi,78,2026-12-02T05:43:35Z
+KR,8,강남,3,,True,True,5000,이상화,kiwi,78,2026-12-02T05:43:35Z
+KR,9,개막,3,,True,True,500,탁구,kiwi,78,2026-12-02T05:43:35Z
+KR,10,개최,3,,True,True,500,스포츠,kiwi,78,2026-12-02T05:43:35Z
+KR,11,고군산군도,3,,True,True,200,새만금,kiwi,78,2026-12-02T05:43:35Z
+KR,12,광인,3,,True,True,200,권력,kiwi,78,2026-12-02T05:43:35Z
+KR,13,국민,3,,True,True,500,육군사관학교,kiwi,78,2026-12-02T05:43:35Z
+KR,14,권력,3,,True,True,200,권력,kiwi,78,2026-12-02T05:43:35Z
+KR,15,김유정,3,,True,True,10000,김유정,kiwi,78,2026-12-02T05:43:35Z
+KR,16,대신증권,3,,True,True,2000,주주,kiwi,78,2026-12-02T05:43:35Z
+KR,17,마이클,3,,True,True,10000,마이클 케인,kiwi,78,2026-12-02T05:43:35Z
+KR,18,배당,3,,True,True,2000,주주,kiwi,78,2026-12-02T05:43:35Z
+KR,19,버핏,3,,True,True,50000,워렌버핏,kiwi,78,2026-12-02T05:43:35Z
+KR,20,선수단,3,,True,True,500,탁구,kiwi,78,2026-12-02T05:43:35Z
+US,1,warriors,11,,True,True,202900,southern california floods / josh green / brandon williams / draymond green / warriors game today / warriors schedule,rules,98,2026-12-02T05:44:39Z
+US,2,king,7,,True,True,201400,burger king / anthony edwards / bones hyland / warriors schedule,rules,98,2026-12-02T05:44:39Z
+US,3,earthquake,7,,True,True,7200,earthquake alaska / anchorage earthquake / recent earthquakes in alaska,rules,98,2026-12-02T05:44:39Z
+US,4,reveals,5,,True,True,1800,damian lillard / kate flannery / warriors game today / va,rules,98,2026-12-02T05:44:39Z
+US,5,star,5,5,False,False,4000,zendaya / bob chesney / kate flannery / mark harmon,rules,98,2026-12-02T05:44:39Z
+US,6,return,5,,True,True,3000,josh green / damian lillard / brandon williams,rules,98,2026-12-02T05:44:39Z
+US,7,ucla,5,,True,True,3000,oregon vs ucla / bob chesney,rules,98,2026-12-02T05:44:39Z
+US,8,december,4,,True,True,204000,home alone mcdonalds meal / attack on titan / oregon vs ucla,rules,98,2026-12-02T05:44:39Z
+US,9,injury,4,,True,True,202000,southern california floods / josh green / damian lillard,rules,98,2026-12-02T05:44:39Z
+US,10,award,4,,True,True,1200,anthony edwards / claire foy,rules,98,2026-12-02T05:44:39Z
+US,11,nov,4,,True,False,2200,la times / warriors game today,rules,98,2026-12-02T05:44:39Z
+US,12,review,4,'-9,False,False,201000,knicks vs bulls / michelle yeoh,rules,98,2026-12-02T05:44:39Z
+US,13,timberwolves,4,,True,True,1200,anthony edwards / bones hyland,rules,98,2026-12-02T05:44:39Z
+US,14,alaska,3,,True,True,7200,earthquake alaska / anchorage earthquake / recent earthquakes in alaska,rules,98,2026-12-02T05:44:39Z
+US,15,attack,3,'-14,False,False,2200,attack on titan / cameroon,rules,98,2026-12-02T05:44:39Z
+US,16,become,3,,True,True,502000,kyle kennedy spinal cord injury / zendaya,rules,98,2026-12-02T05:44:39Z
+US,17,california,3,,True,True,200200,southern california floods / recent earthquakes in alaska,rules,98,2026-12-02T05:44:39Z
+US,18,cause,3,,True,False,500200,kyle kennedy spinal cord injury / recent earthquakes in alaska,rules,98,2026-12-02T05:44:39Z
+US,19,curry,3,,True,True,201000,southern california floods / brandon williams,rules,98,2026-12-02T05:44:39Z
+US,20,death,3,'-14,False,False,500200,kyle kennedy spinal cord injury / cameroon,rules,98,2026-12-02T05:44:39Z
+JP,1,事件,9,15,False,False,44000,亀山 薫 / 母親 / 渡辺優樹 / 強盗,mecab,122,2026-12-02T05:45:34Z
+JP,2,死去,9,,True,True,90000,ウォーレン・バフェット / 外耳道がん / マイケル ケイン,mecab,122,2026-12-02T05:45:34Z
+JP,3,大阪,6,'-2,False,False,32000,増田紗織 / 森ノ宮駅 / 強盗,mecab,122,2026-12-02T05:45:34Z
+JP,4,逮捕,6,,True,True,45000,母親 / 阿部伸行 / ぱんちゃん璃奈,mecab,122,2026-12-02T05:45:34Z
+JP,5,通信,5,,True,True,52600,ウォーレン・バフェット / フラット35 / ドイツ / フィラデルフィア半導体株指数 / ガソリン,mecab,122,2026-12-02T05:45:34Z
+JP,6,出演,5,,True,True,140500,尾崎豆 / マイケル ケイン / 名探偵コナン 映画 / ユニ春,mecab,122,2026-12-02T05:45:34Z
+JP,7,ランナー,5,,True,True,20200,横紋筋融解症 / 資生堂,mecab,122,2026-12-02T05:45:34Z
+JP,8,中日,5,7,False,False,2100,バンテリンドーム ナゴヤ / のもとけ,mecab,122,2026-12-02T05:45:34Z
+JP,9,母親,5,,True,True,21000,母親 / 野田聖子,mecab,122,2026-12-02T05:45:34Z
+JP,10,求刑,5,,True,True,4000,渡辺優樹 / 強盗,mecab,122,2026-12-02T05:45:34Z
+JP,11,相棒,5,,True,True,20200,亀山 薫 / 資生堂,mecab,122,2026-12-02T05:45:34Z
+JP,12,スポーツ,4,'-7,False,False,142000,関原翔 / 鈴木貴之 / 増田紗織 / バンテリンドーム ナゴヤ,mecab,122,2026-12-02T05:45:34Z
+JP,13,時事,4,,True,True,52500,ウォーレン・バフェット / ドイツ / フラット35 / フィラデルフィア半導体株指数,mecab,122,2026-12-02T05:45:34Z
+JP,14,女性,4,'-7,False,False,60000,増田紗織 / 母親 / 阿部伸行,mecab,122,2026-12-02T05:45:34Z
+JP,15,登場,4,,True,True,3000,セブン-イレブン / playstation plus / ユニ春,mecab,122,2026-12-02T05:45:34Z
+JP,16,ライブ,4,,True,True,700,ユニ春 / 亀梨 和也,mecab,122,2026-12-02T05:45:34Z
+JP,17,中国籍,4,'-3,False,False,22000,母親 / 強盗,mecab,122,2026-12-02T05:45:34Z
+JP,18,周年,4,,True,True,22000,外耳道がん / セブン-イレブン,mecab,122,2026-12-02T05:45:34Z
+JP,19,強盗,4,,True,False,4000,渡辺優樹 / 強盗,mecab,122,2026-12-02T05:45:34Z
+JP,20,懲役,4,,True,False,4000,渡辺優樹 / 強盗,mecab,122,2026-12-02T05:45:34Z
+ALL,,개념: 일본,11,,,,,KR 5 / US 0 / JP 6,,,
+ALL,,개념: 한국,8,,,,,KR 6 / US 0 / JP 2,,,
+ALL,,개념: 월드컵,6,,,,,KR 3 / US 0 / JP 3,,,
+ALL,,개념: 엔비디아,5,,,,,KR 3 / US 0 / JP 2,,,
+ALL,,개념: 인공지능,4,,,,,KR 2 / US 0 / JP 2,,,
+ALL,,개념: 전쟁,2,,,,,KR 1 / US 0 / JP 1,,,
+ALL,,개념: 지진,7,,,,,KR 0 / US 7 / JP 0,,,
+ALL,,개념: 중국,4,,,,,KR 0 / US 0 / JP 4,,,
+ALL,,개념: 반도체,2,,,,,KR 0 / US 0 / JP 2,,,
+ALL,,개념: 축구,2,,,,,KR 2 / US 0 / JP 0,,,
+ALL,,개념: 관세,2,,,,,KR 0 / US 0 / JP 2,,,
+ALL,,개념: 금리,1,,,,,KR 0 / US 0 / JP 1,,,
+ALL,,개념: 석유,1,,,,,KR 0 / US 0 / JP 1,,,
+KR/US/JP,,공통: warren buffett,3,,,,2015000,,,,
+KR/US/JP,,공통: michael caine,3,,,,2007000,,,,
+KR/US/JP,,공통: bayern vs hertha,3,,,,50400,,,,
+KR/US/JP,,공통: 巴菲特,3,,,,22200,,,,
+KR/US/JP,,공통: inter vs genoa,3,,,,10300,,,,
+US/JP,,공통: mlb,2,,,,50500,,,,
+KR/JP,,공통: cnn,2,,,,10100,,,,
+KR/JP,,공통: dazn,2,,,,7000,,,,
+KR/JP,,공통: ตรวจหวย,2,,,,2200,,,,
+KR/JP,,공통: bangladesh vs south africa,2,,,,1500,,,,

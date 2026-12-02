@@ -1,0 +1,51 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,7d,2026-12-02T05:46:03Z,top,weather,100,100,False,1,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,gta 6,72,72,False,'-1,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,nfl,66,66,False,4,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,google,58,58,False,'-1,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,amazon,57,57,False,1,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,youtube,48,48,False,'-1,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,walmart,43,43,False,1,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,apple,35,35,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,reddit,28,28,False,1,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,target,27,27,False,6,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,news,25,25,False,'-2,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,thanksgiving 2026,23,23,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,facebook,21,21,False,'-2,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,costco,20,20,False,0,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,gmail,19,19,False,'-3,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,chatgpt,18,18,False,1,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,nba,17,17,False,'-2,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,weather tomorrow,17,17,False,3,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,cowboys,16,16,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,coach,16,16,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,ps5,14,14,False,'-8,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,home depot,14,14,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,best buy,14,14,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,wordle,14,14,False,'-5,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,top,nike,14,14,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,michael caine,5850,Breakout,True,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,bronson reed,3300,"'+3,300%",False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,warren buffett,2950,"'+2,950%",False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,eagles vs cowboys,2700,"'+2,700%",False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,broncos vs steelers,2600,"'+2,600%",False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,seahawks vs 49ers,2300,"'+2,300%",False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,chiefs vs bills,1950,"'+1,950%",False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,aaron rodgers,1700,"'+1,700%",False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,bears vs lions,1650,"'+1,650%",False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,packers vs rams,1550,"'+1,550%",False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,auburn vs alabama,1350,"'+1,350%",False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,michigan vs ohio state,1350,"'+1,350%",False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,warren buffet,1150,"'+1,150%",False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,thanksgiving 2026,600,'+600%,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,earthquake now,450,'+450%,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,football games today,180,'+180%,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,nfl games today,170,'+170%,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,macys,160,'+160%,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,steelers,140,'+140%,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,bills,120,'+120%,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,chiefs,120,'+120%,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,nfl games,110,'+110%,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,cowboys,110,'+110%,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,eagles,110,'+110%,False,,2026-11-18 2026-11-24,ok
+US,7d,2026-12-02T05:46:03Z,rising,victoria secret,100,'+100%,False,,2026-11-18 2026-11-24,ok

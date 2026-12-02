@@ -1,0 +1,51 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,1m,2026-12-02T05:46:10Z,top,weather,100,100,False,0,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,google,80,80,False,0,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,youtube,61,61,False,0,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,amazon,58,58,False,0,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,gta 6,56,56,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,nfl,56,56,False,'-1,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,news,39,39,False,0,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,thanksgiving,39,39,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,walmart,38,38,False,0,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,test,28,28,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,facebook,27,27,False,'-1,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,gmail,24,24,False,'-1,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,chatgpt,23,23,False,'-1,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,target,22,22,False,4,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,nba,22,22,False,'-2,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,costco,21,21,False,3,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,wordle,19,19,False,3,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,translate,18,18,False,'-3,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,weather tomorrow,17,17,False,5,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,email,17,17,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,calculator,16,16,False,'-4,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,instagram,16,16,False,0,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,home depot,13,13,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,yahoo,13,13,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,top,coach,13,13,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,gta 6,1600,"'+1,600%",False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,michael caine,1300,"'+1,300%",False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,bears vs lions,800,'+800%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,chiefs vs bills,750,'+750%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,broncos vs steelers,700,'+700%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,warren buffett,600,'+600%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,nvidia stock,500,'+500%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,thanksgiving,500,'+500%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,thanksgiving 2026,500,'+500%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,steelers vs bengals,350,'+350%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,haloti ngata,300,'+300%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,warren buffet,250,'+250%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,krillion,250,'+250%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,aaron rodgers,250,'+250%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,nba standings,190,'+190%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,spotify wrapped 2026,170,'+170%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,when does spotify wrapped come out,120,'+120%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,nme,120,'+120%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,uggs,90,'+90%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,best office chair,90,'+90%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,aritzia,90,'+90%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,best budget phone,80,'+80%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,best pizza recipe,80,'+80%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,michael caine movies,70,'+70%,False,,2026-10-03 2026-11-01,ok
+US,1m,2026-12-02T05:46:10Z,rising,bengals,60,'+60%,False,,2026-10-03 2026-11-01,ok
