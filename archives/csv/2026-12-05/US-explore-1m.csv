@@ -1,0 +1,51 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,1m,2026-12-04T06:54:17Z,top,weather,100,100,False,0,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,google,79,79,False,0,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,youtube,59,59,False,0,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,gta 6,58,58,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,amazon,58,58,False,'-1,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,nfl,50,50,False,0,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,news,39,39,False,0,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,walmart,39,39,False,0,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,test,27,27,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,facebook,25,25,False,0,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,gmail,24,24,False,0,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,chatgpt,23,23,False,0,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,nba,21,21,False,1,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,target,21,21,False,5,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,costco,21,21,False,5,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,wordle,19,19,False,0,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,translate,18,18,False,'-2,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,weather tomorrow,17,17,False,5,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,calculator,16,16,False,'-2,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,instagram,15,15,False,2,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,home depot,14,14,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,yahoo,12,12,False,2,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,maps,11,11,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,best buy,11,11,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,top,lowes,10,10,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,gta 6,1500,"'+1,500%",False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,michael caine,1450,"'+1,450%",False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,warren buffett,800,'+800%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,bears vs lions,750,'+750%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,broncos vs steelers,700,'+700%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,nvidia stock,600,'+600%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,chiefs vs rams,500,'+500%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,earthquake now,450,'+450%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,thanksgiving 2026,400,'+400%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,aaron rodgers,400,'+400%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,mcdonalds home alone meal,300,'+300%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,gabrielle mooney,300,'+300%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,earthquake,250,'+250%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,krillion,250,'+250%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,chi mcbride,200,'+200%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,best travel backpack,150,'+150%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,macys,120,'+120%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,best coffee maker,120,'+120%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,uggs,100,'+100%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,aritzia,80,'+80%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,cavaliers vs bulls,80,'+80%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,pandora,70,'+70%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,alo,70,'+70%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,hollister,60,'+60%,False,,2026-10-05 2026-11-03,ok
+US,1m,2026-12-04T06:54:17Z,rising,jcpenney,60,'+60%,False,,2026-10-05 2026-11-03,ok

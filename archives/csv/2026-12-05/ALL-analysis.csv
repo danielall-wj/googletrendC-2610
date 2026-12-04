@@ -1,0 +1,80 @@
+﻿국가,순위,단어,기사 수,순위 변동,신규,급부상,관련 검색량 합,관련 트렌드,분석기,기사 총수,원본 수집 UTC
+KR,1,인정,3,1,False,False,101200,젠슨 황 / 판결 / 미국 항공 우주국,kiwi,93,2026-12-04T16:56:44Z
+KR,2,주말,3,'-1,False,False,200500,내일 날씨 / 기상,kiwi,93,2026-12-04T16:56:44Z
+KR,3,LG전자,3,2,False,False,200,lg전자,kiwi,93,2026-12-04T16:56:44Z
+KR,4,awards,3,,True,True,200,sbs,kiwi,93,2026-12-04T16:56:44Z
+KR,5,entertainment,3,,True,True,200,sbs,kiwi,93,2026-12-04T16:56:44Z
+KR,6,hyun,3,,True,True,200,sbs,kiwi,93,2026-12-04T16:56:44Z
+KR,7,moo,3,,True,True,200,sbs,kiwi,93,2026-12-04T16:56:44Z
+KR,8,qwen,3,0,False,False,200,qwen4,kiwi,93,2026-12-04T16:56:44Z
+KR,9,경기,3,,True,False,20000,토트넘 대 풀럼,kiwi,93,2026-12-04T16:56:44Z
+KR,10,금연,3,,True,True,100,이선민,kiwi,93,2026-12-04T16:56:44Z
+KR,11,김건학,3,,True,True,2000,김건학,kiwi,93,2026-12-04T16:56:44Z
+KR,12,날씨,3,,True,True,200000,내일 날씨,kiwi,93,2026-12-04T16:56:44Z
+KR,13,대통령,3,'-2,False,False,200,인도네시아 대통령,kiwi,93,2026-12-04T16:56:44Z
+KR,14,디저트,3,'-2,False,False,200,머랭롤,kiwi,93,2026-12-04T16:56:44Z
+KR,15,미달,3,,True,True,200,전공의,kiwi,93,2026-12-04T16:56:44Z
+KR,16,박철규,3,,True,True,2000,박철규,kiwi,93,2026-12-04T16:56:44Z
+KR,17,아들,3,,True,True,1000,조관우,kiwi,93,2026-12-04T16:56:44Z
+KR,18,악뮤,3,,True,True,200,이수현,kiwi,93,2026-12-04T16:56:44Z
+KR,19,온통대전,3,,True,True,100,온통대전,kiwi,93,2026-12-04T16:56:44Z
+KR,20,인니,3,'-6,False,False,200,인도네시아 대통령,kiwi,93,2026-12-04T16:56:44Z
+US,1,jazz,6,0,False,False,100500,jazz vs trail blazers / ace bailey,rules,73,2026-12-04T16:57:49Z
+US,2,million,5,0,False,False,900,paris hilton / carrie coon / radar,rules,73,2026-12-04T16:57:49Z
+US,3,chiefs,4,,True,True,710000,kc standings nfl / chiefs rams / chiefs schedule,rules,73,2026-12-04T16:57:49Z
+US,4,dec,3,,True,False,301000,monterrey - guadalajara / wizards vs heat / uc san diego basketball,rules,73,2026-12-04T16:57:49Z
+US,5,star,3,,True,True,10600,dispatch season 2 / jaime pressly / salli newman,rules,73,2026-12-04T16:57:49Z
+US,6,west,3,,True,False,511000,kc standings nfl / chiefs schedule / uc san diego basketball,rules,73,2026-12-04T16:57:49Z
+US,7,galatasaray,3,,True,True,3000,galatasaray vs rizespor / galatasaray - rizespor,rules,73,2026-12-04T16:57:49Z
+US,8,high,3,'-3,False,False,100200,wizards vs heat / carrie coon,rules,73,2026-12-04T16:57:49Z
+US,9,nfl,3,,True,False,510000,kc standings nfl / chiefs schedule,rules,73,2026-12-04T16:57:49Z
+US,10,rams,3,'-4,False,False,700000,kc standings nfl / chiefs rams,rules,73,2026-12-04T16:57:49Z
+US,11,rizespor,3,,True,True,3000,galatasaray vs rizespor / galatasaray - rizespor,rules,73,2026-12-04T16:57:49Z
+US,12,utah,3,,True,False,100500,jazz vs trail blazers / ace bailey,rules,73,2026-12-04T16:57:49Z
+US,13,arrested,3,,True,True,500,jaime pressly,rules,73,2026-12-04T16:57:49Z
+US,14,caddie,3,,True,True,1000,scottie scheffler,rules,73,2026-12-04T16:57:49Z
+US,15,dispatch,3,'-5,False,False,10000,dispatch season 2,rules,73,2026-12-04T16:57:49Z
+US,16,dlc,3,,True,True,500,resident evil requiem dlc,rules,73,2026-12-04T16:57:49Z
+US,17,dui,3,,True,True,500,jaime pressly,rules,73,2026-12-04T16:57:49Z
+US,18,evil requiem,3,,True,True,500,resident evil requiem dlc,rules,73,2026-12-04T16:57:49Z
+US,19,fbi,3,,True,True,500,health care fraud,rules,73,2026-12-04T16:57:49Z
+US,20,gilded age,3,'-9,False,False,200,carrie coon,rules,73,2026-12-04T16:57:49Z
+JP,1,告白,4,,True,True,60000,ファーストサマーウイカ / 鈴木 杏樹 / 遭難,mecab,91,2026-12-04T16:58:47Z
+JP,2,兄弟,4,0,False,False,22000,豊臣秀長 / 菅田将暉,mecab,91,2026-12-04T16:58:47Z
+JP,3,鈴木,4,,True,True,40000,鈴木 杏樹 / 仲野太賀,mecab,91,2026-12-04T16:58:47Z
+JP,4,ドラマ,3,0,False,False,40200,豊臣秀長 / 遭難 / ヒルナンデス,mecab,91,2026-12-04T16:58:47Z
+JP,5,ファン,3,,True,True,31000,豊臣秀長 / 永野芽郁 / dazn,mecab,91,2026-12-04T16:58:47Z
+JP,6,ロシア,3,,True,True,102000,vivant 映画 ネタバレ / ロシア核兵器事故,mecab,91,2026-12-04T16:58:47Z
+JP,7,演技,3,,True,False,30000,仲野太賀 / 永野芽郁,mecab,91,2026-12-04T16:58:47Z
+JP,8,argentina,3,,True,True,200,u17,mecab,91,2026-12-04T16:58:47Z
+JP,9,cup,3,,True,True,200,u17,mecab,91,2026-12-04T16:58:47Z
+JP,10,spain,3,,True,True,200,u17,mecab,91,2026-12-04T16:58:47Z
+JP,11,world,3,,True,True,200,u17,mecab,91,2026-12-04T16:58:47Z
+JP,12,ぼかし,3,'-1,False,False,200,田中みな実,mecab,91,2026-12-04T16:58:47Z
+JP,13,みな実,3,'-1,False,False,200,田中みな実,mecab,91,2026-12-04T16:58:47Z
+JP,14,アイドル妻,3,'-1,False,False,200,田中みな実,mecab,91,2026-12-04T16:58:47Z
+JP,15,アジア,3,,True,True,2000,のん,mecab,91,2026-12-04T16:58:47Z
+JP,16,ウィノナ,3,,True,True,10000,ウィノナライダー,mecab,91,2026-12-04T16:58:47Z
+JP,17,エルニーニョ,3,'-2,False,False,200,ゴジラエルニーニョ,mecab,91,2026-12-04T16:58:47Z
+JP,18,キム役,3,,True,True,10000,ウィノナライダー,mecab,91,2026-12-04T16:58:47Z
+JP,19,シザーハンズ,3,,True,True,10000,ウィノナライダー,mecab,91,2026-12-04T16:58:47Z
+JP,20,ファーストサマーウイカ,3,,True,True,20000,ファーストサマーウイカ,mecab,91,2026-12-04T16:58:47Z
+ALL,,개념: 일본,9,,,,,KR 3 / US 1 / JP 5,,,
+ALL,,개념: 우크라이나,4,,,,,KR 0 / US 3 / JP 1,,,
+ALL,,개념: 인공지능,2,,,,,KR 1 / US 0 / JP 1,,,
+ALL,,개념: 러시아,4,,,,,KR 0 / US 0 / JP 4,,,
+ALL,,개념: 중국,3,,,,,KR 0 / US 0 / JP 3,,,
+ALL,,개념: 지진,3,,,,,KR 0 / US 0 / JP 3,,,
+ALL,,개념: 비트코인,2,,,,,KR 2 / US 0 / JP 0,,,
+ALL,,개념: 한국,2,,,,,KR 0 / US 0 / JP 2,,,
+ALL,,개념: 야구,1,,,,,KR 0 / US 0 / JP 1,,,
+ALL,,개념: 농구,1,,,,,KR 1 / US 0 / JP 0,,,
+ALL,,개념: 삼성,1,,,,,KR 1 / US 0 / JP 0,,,
+ALL,,개념: 월드컵,1,,,,,KR 0 / US 0 / JP 1,,,
+KR/US/JP,,공통: spurs vs fulham,3,,,,50400,,,,
+KR/US/JP,,공통: nepal vs italy,3,,,,5000,,,,
+KR/JP,,공통: 젠슨 황,2,,,,100100,,,,
+US/JP,,공통: juventus vs sassuolo,2,,,,10200,,,,
+KR/US,,공통: south africa vs bangladesh,2,,,,6000,,,,
+KR/JP,,공통: ionq,2,,,,1200,,,,
+KR/JP,,공통: qwen4,2,,,,700,,,,

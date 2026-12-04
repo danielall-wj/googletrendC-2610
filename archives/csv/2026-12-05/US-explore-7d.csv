@@ -1,0 +1,46 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,7d,2026-12-04T06:54:08Z,top,weather,100,100,False,1,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,google,77,77,False,1,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,amazon,66,66,False,2,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,youtube,56,56,False,2,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,nfl,54,54,False,'-1,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,walmart,41,41,False,1,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,apple,39,39,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,reddit,32,32,False,1,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,news,32,32,False,'-1,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,target,26,26,False,3,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,gmail,24,24,False,7,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,facebook,23,23,False,'-2,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,chatgpt,22,22,False,6,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,costco,21,21,False,'-2,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,nba,19,19,False,2,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,weather tomorrow,18,18,False,0,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,wordle,18,18,False,5,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,translate,17,17,False,5,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,coach,16,16,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,nike,16,16,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,calculator,15,15,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,spotify,15,15,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,ps5,15,15,False,'-8,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,home depot,15,15,False,1,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,top,best buy,14,14,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,michael caine,6050,Breakout,True,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,warren buffett,4450,"'+4,450%",False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,bronson reed,3400,"'+3,400%",False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,chiefs vs rams,2300,"'+2,300%",False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,seahawks vs 49ers,1800,"'+1,800%",False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,broncos vs steelers,1750,"'+1,750%",False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,gabrielle mooney,1650,"'+1,650%",False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,auburn vs alabama,1200,"'+1,200%",False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,michigan vs ohio state,1100,"'+1,100%",False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,earthquake now,450,'+450%,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,spotify,120,'+120%,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,burger king,100,'+100%,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,google classroom,80,'+80%,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,clever,80,'+80%,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,alabama football,70,'+70%,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,oregon football,60,'+60%,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,premier league,50,'+50%,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,victoria secret,50,'+50%,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,google docs,50,'+50%,False,,2026-11-20 2026-11-26,ok
+US,7d,2026-12-04T06:54:08Z,rising,dicks sporting goods,40,'+40%,False,,2026-11-20 2026-11-26,ok
