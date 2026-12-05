@@ -1,7 +1,9 @@
 name: Daily CSV archive
 on:
   schedule:
-    - cron: '0 9 * * *' # 18:00 KST
+    # 18:13 KST 본 실행 + 20:13 · 22:13 예비. 정각 예약이 밀려 데이터가 3시간을 넘겨 거부되곤 했다(2026-12-05 확인).
+    # 오늘 보관본이 있으면 archive_csv.py가 건너뛰므로 하루 1번만 남는다.
+    - cron: '13 9,11,13 * * *'
   workflow_dispatch:
 permissions:
   contents: write

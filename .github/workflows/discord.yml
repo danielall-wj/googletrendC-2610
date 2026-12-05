@@ -1,7 +1,9 @@
 name: Discord briefing
 on:
   schedule:
-    - cron: '0 10 * * *' # 19:00 KST — KR/JP/US Top 5, once daily
+    # 19:17 KST 본 실행 + 20:17 · 21:17 예비 (19~22시 창 안). 정각 예약은 몇 시간씩 밀려 창을 놓쳤다(2026-12-05 확인).
+    # 이미 보낸 날은 notify_discord.py가 건너뛰므로 하루 1번만 보낸다.
+    - cron: '17 10,11,12 * * *' # KR/JP/US Top 5, once daily
   workflow_dispatch:
     inputs:
       slot:
