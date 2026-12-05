@@ -1,0 +1,51 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,7d,2026-12-05T00:56:41Z,top,weather,100,100,False,0,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,google,81,81,False,2,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,amazon,62,62,False,2,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,games,61,61,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,youtube,55,55,False,2,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,nfl,44,44,False,'-3,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,ai,38,38,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,walmart,37,37,False,'-2,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,reddit,32,32,False,0,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,news,31,31,False,'-2,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,gmail,24,24,False,11,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,facebook,23,23,False,0,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,chatgpt,22,22,False,11,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,target,22,22,False,'-3,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,costco,19,19,False,'-2,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,wordle,19,19,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,nba,18,18,False,1,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,translate,18,18,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,weather tomorrow,17,17,False,2,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,flights,17,17,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,calculator,16,16,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,spotify,15,15,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,earthquake,14,14,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,instagram,14,14,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,top,netflix,13,13,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,michael caine,6250,Breakout,True,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,warren buffett,4900,"'+4,900%",False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,chiefs vs rams,2650,"'+2,650%",False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,seahawks vs 49ers,1750,"'+1,750%",False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,warren buffet,1650,"'+1,650%",False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,auburn vs alabama,1050,"'+1,050%",False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,earthquake now,1000,"'+1,000%",False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,jawn,900,'+900%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,spotify wrapped 2026,900,'+900%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,michigan vs ohio state,800,'+800%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,earthquake,650,'+650%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,bronson reed,400,'+400%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,clever,200,'+200%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,google classroom,190,'+190%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,blooket,190,'+190%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,blooket join,160,'+160%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,spotify,150,'+150%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,kahoot,140,'+140%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,gimkit,130,'+130%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,burger king,120,'+120%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,google games,100,'+100%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,canva,90,'+90%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,google docs,80,'+80%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,alabama football,60,'+60%,False,,2026-11-21 2026-11-27,ok
+US,7d,2026-12-05T00:56:41Z,rising,oregon football,60,'+60%,False,,2026-11-21 2026-11-27,ok
