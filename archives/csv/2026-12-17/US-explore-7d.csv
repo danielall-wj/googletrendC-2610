@@ -1,0 +1,46 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,7d,2026-12-16T05:57:08Z,top,weather,100,100,False,0,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,google,70,70,False,0,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,amazon,51,51,False,0,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,games,50,50,False,1,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,youtube,48,48,False,'-1,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,nfl,46,46,False,0,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,walmart,33,33,False,1,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,news,28,28,False,1,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,reddit,28,28,False,1,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,gmail,21,21,False,2,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,facebook,21,21,False,2,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,target,20,20,False,4,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,chatgpt,19,19,False,2,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,wordle,19,19,False,4,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,nba,18,18,False,2,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,weather tomorrow,16,16,False,6,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,calculator,16,16,False,4,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,costco,16,16,False,2,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,doomsday,16,16,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,translate,16,16,False,'-1,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,instagram,15,15,False,4,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,netflix,12,12,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,krillion,12,12,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,blooket,12,12,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,top,bills,11,11,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,punch the monkey,3700,"'+3,700%",False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,bills vs packers,2300,"'+2,300%",False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,lee majors,2050,"'+2,050%",False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,steelers vs jaguars,1900,"'+1,900%",False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,cheers actor tim cunningham passes,1850,"'+1,850%",False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,vikings vs patriots,1500,"'+1,500%",False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,chiefs vs bengals,1400,"'+1,400%",False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,jonbenet ramsey,1300,"'+1,300%",False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,rams vs 49ers,1200,"'+1,200%",False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,broncos vs jets,1050,"'+1,050%",False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,army navy game,900,'+900%,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,chivas vs cruz azul,900,'+900%,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,spurs vs cavaliers,900,'+900%,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,bucky irving,800,'+800%,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,real zaragoza vs barcelona,700,'+700%,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,kelsey grammer,500,'+500%,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,avengers doomsday,120,'+120%,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,doomsday,120,'+120%,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,ufc,90,'+90%,False,,2026-12-02 2026-12-08,ok
+US,7d,2026-12-16T05:57:08Z,rising,chivas,70,'+70%,False,,2026-12-02 2026-12-08,ok
