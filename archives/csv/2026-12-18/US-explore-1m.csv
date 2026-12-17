@@ -1,0 +1,51 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,1m,2026-12-17T00:02:52Z,top,weather,100,100,False,0,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,google,72,72,False,0,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,games,57,57,False,3,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,amazon,56,56,False,0,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,youtube,52,52,False,'-2,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,nfl,51,51,False,'-1,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,walmart,38,38,False,2,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,ai,36,36,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,news,32,32,False,'-2,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,apple,32,32,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,reddit,29,29,False,'-1,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,facebook,23,23,False,'-1,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,gmail,22,22,False,'-1,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,target,22,22,False,4,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,drive,20,20,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,chatgpt,19,19,False,'-3,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,nba,19,19,False,'-3,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,costco,19,19,False,'-2,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,wordle,18,18,False,1,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,translate,17,17,False,'-3,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,weather tomorrow,16,16,False,3,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,calculator,15,15,False,'-1,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,chat,14,14,False,'-4,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,instagram,14,14,False,'-2,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,top,home depot,12,12,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,warren buffett,1150,"'+1,150%",False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,army navy game,500,'+500%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,bucky irving,400,'+400%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,final grade calculator,300,'+300%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,dune 3,200,'+200%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,doomsday,200,'+200%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,irs adoption tax credit refunds,200,'+200%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,doomsday tickets,190,'+190%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,krillion,160,'+160%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,macys,130,'+130%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,tapirs,110,'+110%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,bath and body works,110,'+110%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,spurs vs cavaliers,110,'+110%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,doomsday reviews,110,'+110%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,bitcoin price,100,'+100%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,uggs,90,'+90%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,shop holiday decor on sale,90,'+90%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,btc,80,'+80%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,nathan leftenant,80,'+80%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,pandora,80,'+80%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,tornado watch,70,'+70%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,ind vs sl,70,'+70%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,nvidia stock,60,'+60%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,kohls,60,'+60%,False,,2026-10-18 2026-11-16,ok
+US,1m,2026-12-17T00:02:52Z,rising,chess com,60,'+60%,False,,2026-10-18 2026-11-16,ok
