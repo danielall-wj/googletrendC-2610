@@ -1,0 +1,51 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,3m,2026-12-20T00:55:53Z,top,weather,100,100,False,0,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,google,84,84,False,1,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,youtube,58,58,False,2,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,amazon,56,56,False,0,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,games,52,52,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,nfl,50,50,False,11,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,news,38,38,False,'-1,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,ai,38,38,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,walmart,34,34,False,1,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,reddit,31,31,False,'-2,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,gta 6,29,29,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,facebook,24,24,False,'-1,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,gmail,24,24,False,1,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,chatgpt,21,21,False,1,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,target,19,19,False,3,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,costco,18,18,False,5,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,translate,18,18,False,6,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,wordle,18,18,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,nba,18,18,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,calculator,17,17,False,5,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,instagram,15,15,False,'-2,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,weather tomorrow,15,15,False,0,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,netflix,13,13,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,maps,12,12,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,top,election results,12,12,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,krillion,3000,"'+3,000%",False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,2026 us election results,1700,"'+1,700%",False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,election results,1400,"'+1,400%",False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,wnba playoffs,1300,"'+1,300%",False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,nfl standings,1000,"'+1,000%",False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,jensen huang,850,'+850%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,gta 6,800,'+800%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,nba scores,750,'+750%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,thanksgiving 2026,600,'+600%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,nfl scores,550,'+550%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,nhl scores,400,'+400%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,steelers,250,'+250%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,blooket,200,'+200%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,cowboys,200,'+200%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,nfl games,200,'+200%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,ncaa football,190,'+190%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,alabama football,170,'+170%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,nfl,170,'+170%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,google classroom,170,'+170%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,nvidia stock,160,'+160%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,georgia football,160,'+160%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,gimkit,160,'+160%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,blooket join,150,'+150%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,football games today,140,'+140%,False,,2026-06-21 2026-09-19,ok
+US,3m,2026-12-20T00:55:53Z,rising,avengers doomsday,140,'+140%,False,,2026-06-21 2026-09-19,ok

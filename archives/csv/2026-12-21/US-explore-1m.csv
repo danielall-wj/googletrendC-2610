@@ -1,0 +1,51 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,1m,2026-12-20T00:55:46Z,top,weather,100,100,False,0,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,google,70,70,False,0,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,amazon,60,60,False,1,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,youtube,53,53,False,'-1,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,nfl,52,52,False,1,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,walmart,40,40,False,2,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,reddit,30,30,False,3,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,facebook,23,23,False,4,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,target,23,23,False,11,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,gmail,22,22,False,3,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,drive,20,20,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,chatgpt,20,20,False,2,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,costco,20,20,False,6,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,nba,19,19,False,1,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,wordle,19,19,False,2,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,translate,16,16,False,2,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,weather tomorrow,16,16,False,8,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,doomsday,16,16,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,calculator,15,15,False,2,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,instagram,14,14,False,3,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,tax,14,14,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,ps5,13,13,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,bears,12,12,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,home depot,12,12,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,top,krillion,11,11,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,earthquake,550,'+550%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,tennessee vs iowa,550,'+550%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,army navy game,550,'+550%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,seahawks vs eagles,500,'+500%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,cfp bracket,450,'+450%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,doomsday,450,'+450%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,byu vs indiana,400,'+400%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,dune 3,350,'+350%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,doomsday tickets,300,'+300%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,college football playoffs,300,'+300%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,doomsday reviews,300,'+300%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,barcelona real sociedad,200,'+200%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,shop holiday decor on sale,200,'+200%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,texas vs boise state,190,'+190%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,cfp,160,'+160%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,ind vs sl,140,'+140%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,nathan leftenant,140,'+140%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,avengers secret wars,130,'+130%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,bath and body works,130,'+130%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,krillion,130,'+130%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,macys,120,'+120%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,lakers vs timberwolves,120,'+120%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,bears vs bills,100,'+100%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,uggs,90,'+90%,False,,2026-10-21 2026-11-19,ok
+US,1m,2026-12-20T00:55:46Z,rising,kohls,80,'+80%,False,,2026-10-21 2026-11-19,ok

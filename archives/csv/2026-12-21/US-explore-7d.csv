@@ -1,0 +1,51 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,7d,2026-12-20T00:55:38Z,top,weather,100,100,False,0,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,google,63,63,False,0,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,youtube,54,54,False,1,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,amazon,54,54,False,'-1,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,games,54,54,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,nfl,50,50,False,'-1,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,doomsday,44,44,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,walmart,35,35,False,'-1,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,news,29,29,False,0,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,reddit,28,28,False,'-2,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,gmail,22,22,False,'-1,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,target,22,22,False,'-1,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,facebook,21,21,False,'-1,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,chatgpt,19,19,False,'-1,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,wordle,18,18,False,0,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,nba,18,18,False,1,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,costco,17,17,False,1,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,weather tomorrow,17,17,False,4,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,calculator,16,16,False,0,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,tax,16,16,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,translate,15,15,False,'-5,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,instagram,15,15,False,'-1,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,bills,14,14,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,49ers,14,14,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,top,avengers doomsday,13,13,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,bucky irving,3400,"'+3,400%",False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,49ers vs chargers,2500,"'+2,500%",False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,seahawks vs eagles,2500,"'+2,500%",False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,lee majors,2250,"'+2,250%",False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,bills vs packers,1950,"'+1,950%",False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,steelers vs jaguars,1650,"'+1,650%",False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,barcelona real sociedad,1250,"'+1,250%",False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,chiefs vs bengals,1050,"'+1,050%",False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,rams vs 49ers,950,'+950%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,broncos vs jets,900,'+900%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,indiana vs byu,900,'+900%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,boise state vs texas,850,'+850%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,iowa vs tennessee,800,'+800%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,doomsday,350,'+350%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,avengers doomsday,300,'+300%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,byu football,200,'+200%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,dune 3,170,'+170%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,doomsday tickets,170,'+170%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,chiefs,160,'+160%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,iowa football,140,'+140%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,jonbenet ramsey,130,'+130%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,tennessee football,120,'+120%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,49ers,90,'+90%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,texas football,60,'+60%,False,,2026-12-06 2026-12-12,ok
+US,7d,2026-12-20T00:55:38Z,rising,college football today,50,'+50%,False,,2026-12-06 2026-12-12,ok
