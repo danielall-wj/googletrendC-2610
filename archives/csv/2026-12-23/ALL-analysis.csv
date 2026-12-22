@@ -1,0 +1,84 @@
+﻿국가,순위,단어,기사 수,순위 변동,신규,급부상,관련 검색량 합,관련 트렌드,분석기,기사 총수,원본 수집 UTC
+KR,1,ai,8,1,False,False,71700,sk하이닉스 / 억만장자 / s&p 500 / 철도 / 이차 전지 / 앤트로픽 주가,kiwi,142,2026-12-22T15:50:06Z
+KR,2,조희대,7,'-1,False,False,75000,조희대 / 이화 여대 학생 총회 / 대한민국 국회 법제사법위원회 / 대진연,kiwi,142,2026-12-22T15:50:06Z
+KR,3,성사,4,,True,True,70200,조희대 / 오현규 / 이화 여대 학생 총회 / 울산 웨일즈,kiwi,142,2026-12-22T15:50:06Z
+KR,4,에일리,4,,True,False,110000,에일리 / 첼시 대 애스턴 빌라,kiwi,142,2026-12-22T15:50:06Z
+KR,5,카드,4,,True,True,20500,유품 정리 / 로보택시,kiwi,142,2026-12-22T15:50:06Z
+KR,6,학생총회,4,,True,False,60000,조희대 / 이화 여대 학생 총회,kiwi,142,2026-12-22T15:50:06Z
+KR,7,미국,3,,True,True,70100,sk하이닉스 / 억만장자 / 지휘관,kiwi,142,2026-12-22T15:50:06Z
+KR,8,크리스마스,3,,True,True,15200,첼시 대 애스턴 빌라 / 손새은 / 정유미,kiwi,142,2026-12-22T15:50:06Z
+KR,9,겨울,3,,True,False,5100,유재석 / 한파,kiwi,142,2026-12-22T15:50:06Z
+KR,10,계약,3,,True,True,20100,기아 pv5 / 아리엘 후라도,kiwi,142,2026-12-22T15:50:06Z
+KR,11,논의,3,,True,True,60000,조희대 / 이화 여대 학생 총회,kiwi,142,2026-12-22T15:50:06Z
+KR,12,산업,3,,True,False,600,전기 요금 / 이차 전지,kiwi,142,2026-12-22T15:50:06Z
+KR,13,손흥민,3,,True,False,30000,김민재 / 오현규,kiwi,142,2026-12-22T15:50:06Z
+KR,14,이적,3,'-6,False,False,10200,오현규 / 울산 웨일즈,kiwi,142,2026-12-22T15:50:06Z
+KR,15,이혼,3,,True,False,110000,에일리 / 첼시 대 애스턴 빌라,kiwi,142,2026-12-22T15:50:06Z
+KR,16,확정,3,'-13,False,False,1100,스마트폰 / 아리엘 후라도,kiwi,142,2026-12-22T15:50:06Z
+KR,17,HLB이노베이션,3,,True,True,100,hlb이노베이션,kiwi,142,2026-12-22T15:50:06Z
+KR,18,SK하이닉스,3,'-7,False,False,50000,sk하이닉스,kiwi,142,2026-12-22T15:50:06Z
+KR,19,lanka,3,,True,True,2000,sri lanka vs india,kiwi,142,2026-12-22T15:50:06Z
+KR,20,pv,3,,True,True,20000,기아 pv5,kiwi,142,2026-12-22T15:50:06Z
+US,1,dec,10,0,False,False,156200,bucks vs spurs / bulls vs heat / boise state basketball / delaware vs miami ohio prediction / vanderbilt basketball / keaton wagler,rules,145,2026-12-22T15:51:27Z
+US,2,christmas,10,0,False,False,522700,weather / nfl standings / kxan weather / weather los angeles / christmas eve supermoon / phoenix weather,rules,145,2026-12-22T15:51:27Z
+US,3,nfl,9,,True,True,1071000,new england patriots vs kansas city chiefs / nfl playoff picture / nfl standings / super bowl 2026,rules,145,2026-12-22T15:51:27Z
+US,4,weather,7,,True,True,501500,weather / kxan weather / weather los angeles,rules,145,2026-12-22T15:51:27Z
+US,5,holiday,6,,True,True,602500,weather / xbox outage / kxan weather / andrew hayes case / weather los angeles,rules,145,2026-12-22T15:51:27Z
+US,6,december,5,5,False,False,1152500,new england patriots vs kansas city chiefs / knicks vs cavaliers / clima / delaware vs miami ohio prediction / christmas eve supermoon,rules,145,2026-12-22T15:51:27Z
+US,7,monday,5,'-4,False,False,9500,epl / boise state basketball / vanderbilt basketball / broncos schedule / keaton wagler,rules,145,2026-12-22T15:51:27Z
+US,8,market,5,,True,True,2900,delaware vs miami ohio prediction / stock market futures / gen x / rare stock market warning signal,rules,145,2026-12-22T15:51:27Z
+US,9,end,5,,True,True,300500,kevin durant / lauren boebert / marlo thomas,rules,145,2026-12-22T15:51:27Z
+US,10,snow,5,'-3,False,False,501000,weather / weather los angeles / phoenix weather,rules,145,2026-12-22T15:51:27Z
+US,11,milwaukee,5,'-6,False,False,101000,bucks vs spurs / vanderbilt basketball,rules,145,2026-12-22T15:51:27Z
+US,12,stock,5,,True,True,700,stock market futures / rare stock market warning signal,rules,145,2026-12-22T15:51:27Z
+US,13,cold,4,'-3,False,False,2500,kxan weather / weather los angeles / christmas eve supermoon / phoenix weather,rules,145,2026-12-22T15:51:27Z
+US,14,future,4,,True,True,211500,kevin durant / daniel radcliffe / brad bird / stock market futures,rules,145,2026-12-22T15:51:27Z
+US,15,hits,4,,True,True,200700,richard portnow / knicks vs cavaliers / weather los angeles / playstation physical games,rules,145,2026-12-22T15:51:27Z
+US,16,nearly,4,,True,True,201700,kevin durant / andrew hayes case / christmas eve supermoon / playstation physical games,rules,145,2026-12-22T15:51:27Z
+US,17,basketball,4,,True,False,203000,kevin durant / boise state basketball / vanderbilt basketball,rules,145,2026-12-22T15:51:27Z
+US,18,war,4,,True,True,1400,iran / hayley atwell / shang-chi sequel after doomsday,rules,145,2026-12-22T15:51:27Z
+US,19,congress,4,,True,True,101000,lauren boebert / iran,rules,145,2026-12-22T15:51:27Z
+US,20,former,4,'-7,False,False,11000,phil mickelson / broncos schedule,rules,145,2026-12-22T15:51:27Z
+JP,1,決定,7,,True,True,62000,プリンスアイスワールド / 映画ちいかわ 人魚の島のひみつ / 中島みゆき / 亀山 薫,mecab,121,2026-12-22T15:52:33Z
+JP,2,ショット,5,'-1,False,False,6500,錦戸亮 / 仲野太賀 / めざましテレビ,mecab,121,2026-12-22T15:52:33Z
+JP,3,不正,5,1,False,False,21500,マイナポータル / 菊間千乃 / 橋下 徹,mecab,121,2026-12-22T15:52:33Z
+JP,4,dow,5,6,False,False,3000,s&p 500 / nasdaq,mecab,121,2026-12-22T15:52:33Z
+JP,5,新聞,4,,True,False,6500,職員 / 信濃毎日新聞 / 埼玉新聞 / こども性暴力防止法,mecab,121,2026-12-22T15:52:33Z
+JP,6,出演,4,,True,True,45000,千鳥 大悟 / プリンスアイスワールド / 錦戸亮,mecab,121,2026-12-22T15:52:33Z
+JP,7,現役,4,,True,True,24000,プリンスアイスワールド / 外傷 / 信濃毎日新聞,mecab,121,2026-12-22T15:52:33Z
+JP,8,アクセス,4,3,False,False,21000,マイナポータル / 菊間千乃,mecab,121,2026-12-22T15:52:33Z
+JP,9,ブラッサム,4,,True,False,10000,ブラッサム 夏井銀次モデル / 錦戸亮,mecab,121,2026-12-22T15:52:33Z
+JP,10,中国,4,,True,True,20200,byd / mers,mecab,121,2026-12-22T15:52:33Z
+JP,11,停止,4,,True,True,40000,マイナポータル / byd,mecab,121,2026-12-22T15:52:33Z
+JP,12,出場,4,,True,True,20200,中島みゆき / 神野大地,mecab,121,2026-12-22T15:52:33Z
+JP,13,映画,4,5,False,False,22000,映画ちいかわ 人魚の島のひみつ / 亀山 薫,mecab,121,2026-12-22T15:52:33Z
+JP,14,東京,4,,True,False,2000,四千頭身 都築 / 東京オートサロン,mecab,121,2026-12-22T15:52:33Z
+JP,15,死亡,4,'-9,False,False,2200,信濃毎日新聞 / mers,mecab,121,2026-12-22T15:52:33Z
+JP,16,錦戸亮,4,,True,False,10000,ブラッサム 夏井銀次モデル / 錦戸亮,mecab,121,2026-12-22T15:52:33Z
+JP,17,限定,4,'-8,False,False,1500,東京オートサロン / こども性暴力防止法,mecab,121,2026-12-22T15:52:33Z
+JP,18,スポーツ,3,,True,False,30500,チェルシー 対 アストン・ビラ / 関本賢太郎 / 橋下 徹,mecab,121,2026-12-22T15:52:33Z
+JP,19,モデル,3,'-12,False,False,16000,カズ レーザー q さま / ブラッサム 夏井銀次モデル / 東京オートサロン,mecab,121,2026-12-22T15:52:33Z
+JP,20,extend,3,,True,False,3000,s&p 500 / nasdaq,mecab,121,2026-12-22T15:52:33Z
+ALL,,개념: 인공지능,10,,,,,KR 9 / US 0 / JP 1,,,
+ALL,,개념: 삼성,8,,,,,KR 6 / US 0 / JP 2,,,
+ALL,,개념: 일본,7,,,,,KR 1 / US 0 / JP 6,,,
+ALL,,개념: 농구,5,,,,,KR 1 / US 4 / JP 0,,,
+ALL,,개념: 중국,4,,,,,KR 0 / US 0 / JP 4,,,
+ALL,,개념: 전쟁,4,,,,,KR 0 / US 4 / JP 0,,,
+ALL,,개념: 한국,3,,,,,KR 3 / US 0 / JP 0,,,
+ALL,,개념: 미국,3,,,,,KR 3 / US 0 / JP 0,,,
+ALL,,개념: 야구,2,,,,,KR 2 / US 0 / JP 0,,,
+ALL,,개념: 엔비디아,2,,,,,KR 2 / US 0 / JP 0,,,
+ALL,,개념: 반도체,2,,,,,KR 2 / US 0 / JP 0,,,
+ALL,,개념: 기후,1,,,,,KR 1 / US 0 / JP 0,,,
+ALL,,개념: 올림픽,1,,,,,KR 0 / US 0 / JP 1,,,
+ALL,,개념: 축구,1,,,,,KR 1 / US 0 / JP 0,,,
+ALL,,개념: 월드컵,1,,,,,KR 1 / US 0 / JP 0,,,
+KR/US/JP,,공통: opus 5.6,3,,,,30000,,,,
+KR/US,,공통: 에일리,2,,,,101000,,,,
+KR/JP,,공통: sri lanka vs india,2,,,,4000,,,,
+KR/JP,,공통: xbox,2,,,,3000,,,,
+KR/JP,,공통: chelsea vs aston villa,2,,,,3000,,,,
+KR/JP,,공통: s&p 500,2,,,,3000,,,,
+KR/JP,,공통: gpt-ada,2,,,,600,,,,
+KR/JP,,공통: chelsea đấu với aston villa,2,,,,300,,,,

@@ -1,0 +1,51 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,1m,2026-12-22T06:40:32Z,top,weather,100,100,False,0,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,google,69,69,False,0,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,amazon,58,58,False,1,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,nfl,56,56,False,2,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,youtube,52,52,False,'-2,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,walmart,39,39,False,2,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,reddit,30,30,False,3,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,target,24,24,False,13,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,facebook,22,22,False,4,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,gmail,21,21,False,4,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,drive,20,20,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,chatgpt,19,19,False,3,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,wordle,18,18,False,6,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,costco,18,18,False,4,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,doomsday,18,18,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,nba,18,18,False,0,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,weather tomorrow,17,17,False,8,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,translate,16,16,False,2,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,flights,15,15,False,'-2,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,calculator,15,15,False,3,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,instagram,14,14,False,3,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,chat,14,14,False,0,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,bears,14,14,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,home depot,12,12,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,top,krillion,11,11,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,bears vs bills,950,'+950%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,seahawks vs eagles,600,'+600%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,patriots vs chiefs,550,'+550%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,army navy game,500,'+500%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,doomsday,500,'+500%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,dune 3,450,'+450%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,trump accounts,400,'+400%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,avengers doomsday,400,'+400%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,frankie valli,350,'+350%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,nick cannon,350,'+350%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,winter solstice,300,'+300%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,tommy devito,250,'+250%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,dune,200,'+200%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,winter solstice 2026,140,'+140%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,nfl standings,120,'+120%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,krillion,120,'+120%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,macys,110,'+110%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,nfl games today,100,'+100%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,uggs,90,'+90%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,kohls,80,'+80%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,krillion unlimited,80,'+80%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,one in a krillion,80,'+80%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,tornado watch,70,'+70%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,btc,70,'+70%,False,,2026-10-23 2026-11-21,ok
+US,1m,2026-12-22T06:40:32Z,rising,nfl today,70,'+70%,False,,2026-10-23 2026-11-21,ok

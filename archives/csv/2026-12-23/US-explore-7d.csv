@@ -1,0 +1,49 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,7d,2026-12-22T06:40:24Z,top,weather,100,100,False,0,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,google,64,64,False,0,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,amazon,55,55,False,0,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,nfl,55,55,False,2,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,doomsday,53,53,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,games,52,52,False,'-1,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,youtube,47,47,False,'-3,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,walmart,39,39,False,0,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,news,29,29,False,0,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,reddit,28,28,False,0,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,target,23,23,False,2,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,gmail,21,21,False,'-1,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,facebook,20,20,False,'-1,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,wordle,18,18,False,2,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,nba,18,18,False,0,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,chatgpt,18,18,False,'-2,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,costco,18,18,False,1,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,bears,18,18,False,7,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,weather tomorrow,17,17,False,0,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,avengers doomsday,16,16,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,tax,15,15,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,calculator,15,15,False,'-5,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,translate,15,15,False,'-3,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,instagram,13,13,False,'-3,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,top,krillion,13,13,False,'-1,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,bucky irving,3800,"'+3,800%",False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,patriots vs chiefs,3050,"'+3,050%",False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,bears vs bills,2600,"'+2,600%",False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,seahawks vs eagles,2550,"'+2,550%",False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,cowboys vs rams,2250,"'+2,250%",False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,49ers vs chargers,1900,"'+1,900%",False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,lions vs vikings,1650,"'+1,650%",False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,frankie valli,1000,"'+1,000%",False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,texas tech vs miami fl,1000,"'+1,000%",False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,iowa vs tennessee,900,'+900%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,texas tech football,750,'+750%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,miami football,350,'+350%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,doomsday,300,'+300%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,avengers doomsday,250,'+250%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,dune 3,200,'+200%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,shop holiday decor on sale,190,'+190%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,ncaa football,140,'+140%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,college football today,110,'+110%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,lakers,100,'+100%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,doomsday tickets,100,'+100%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,college football,90,'+90%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,nfl games today,60,'+60%,False,,2026-12-08 2026-12-14,ok
+US,7d,2026-12-22T06:40:24Z,rising,bears,50,'+50%,False,,2026-12-08 2026-12-14,ok
