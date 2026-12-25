@@ -1,0 +1,51 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,7d,2026-12-25T05:53:33Z,top,weather,100,100,False,0,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,nfl,53,53,False,4,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,google,45,45,False,'-1,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,amazon,44,44,False,'-1,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,walmart,41,41,False,2,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,youtube,39,39,False,'-1,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,doomsday,39,39,False,3,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,target,26,26,False,6,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,christmas 2026,24,24,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,reddit,24,24,False,'-1,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,news,24,24,False,'-3,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,clint eastwood,19,19,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,facebook,19,19,False,'-1,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,costco,18,18,False,5,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,bears,17,17,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,weather tomorrow,17,17,False,2,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,nba,15,15,False,'-2,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,gmail,15,15,False,'-7,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,wordle,14,14,False,'-6,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,chatgpt,13,13,False,'-4,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,eagles,13,13,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,translate,12,12,False,'-2,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,instagram,12,12,False,'-2,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,netflix,12,12,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,top,tax,12,12,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,clint eastwood,7550,Breakout,True,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,patriots vs chiefs,2950,"'+2,950%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,seahawks vs eagles,2350,"'+2,350%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,texans vs eagles,2150,"'+2,150%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,cowboys vs rams,2150,"'+2,150%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,norad santa tracker,1850,"'+1,850%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,bears vs bills,1850,"'+1,850%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,lions vs vikings,1650,"'+1,650%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,ravens vs steelers,1600,"'+1,600%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,nick cannon,1200,"'+1,200%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,boise state vs texas,1200,"'+1,200%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,walmart christmas eve hours,1150,"'+1,150%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,santa tracker 2026,1000,"'+1,000%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,indiana vs byu,1000,"'+1,000%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,texas tech vs miami fl,1000,"'+1,000%",False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,santa tracker,950,'+950%,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,frankie valli,900,'+900%,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,jake paul,800,'+800%,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,christmas 2026,550,'+550%,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,texas tech football,300,'+300%,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,patriots,190,'+190%,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,ncaa football,170,'+170%,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,eagles,170,'+170%,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,college football today,140,'+140%,False,,2026-12-11 2026-12-17,ok
+US,7d,2026-12-25T05:53:33Z,rising,nfl games today,110,'+110%,False,,2026-12-11 2026-12-17,ok
