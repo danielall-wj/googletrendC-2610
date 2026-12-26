@@ -1,0 +1,51 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,7d,2026-12-26T05:46:38Z,top,weather,100,100,False,0,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,nfl,70,70,False,4,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,walmart,44,44,False,4,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,google,44,44,False,'-2,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,amazon,43,43,False,'-1,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,youtube,38,38,False,'-1,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,christmas 2026,36,36,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,doomsday,33,33,False,0,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,bears,27,27,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,target,26,26,False,2,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,reddit,24,24,False,'-1,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,news,23,23,False,'-3,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,bills,22,22,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,clint eastwood,20,20,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,nba,18,18,False,'-1,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,facebook,18,18,False,'-3,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,costco,18,18,False,2,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,weather tomorrow,17,17,False,'-1,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,eagles,14,14,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,gmail,14,14,False,'-9,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,netflix,14,14,False,2,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,chatgpt,13,13,False,'-6,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,wordle,13,13,False,'-8,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,nfl games,13,13,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,top,broncos,13,13,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,clint eastwood,7900,Breakout,True,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,bills vs broncos,3650,"'+3,650%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,bears vs packers,3350,"'+3,350%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,patriots vs chiefs,3100,"'+3,100%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,texans vs eagles,2300,"'+2,300%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,seahawks vs eagles,2150,"'+2,150%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,cowboys vs rams,1900,"'+1,900%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,norad santa tracker,1900,"'+1,900%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,rams vs seahawks,1650,"'+1,650%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,lions vs vikings,1600,"'+1,600%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,bears vs bills,1550,"'+1,550%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,ravens vs steelers,1500,"'+1,500%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,spurs vs knicks,1200,"'+1,200%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,santa tracker,1100,"'+1,100%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,76ers vs lakers,1050,"'+1,050%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,texas tech vs miami fl,1000,"'+1,000%",False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,merry christmas images,950,'+950%,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,frankie valli,900,'+900%,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,christmas 2026,900,'+900%,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,nick cannon,650,'+650%,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,hank williams jr fan prayers,650,'+650%,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,harry potter tv series,650,'+650%,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,merry christmas,400,'+400%,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,patriots,400,'+400%,False,,2026-12-12 2026-12-18,ok
+US,7d,2026-12-26T05:46:38Z,rising,nfl games today,300,'+300%,False,,2026-12-12 2026-12-18,ok

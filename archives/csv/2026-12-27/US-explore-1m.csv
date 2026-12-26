@@ -1,0 +1,51 @@
+﻿국가,기간,수집 UTC,유형,검색어,원본 값,표시값,급등,순위 변동,비교 기간,비교 상태
+US,1m,2026-12-26T05:46:46Z,top,weather,100,100,False,0,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,google,62,62,False,0,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,nfl,56,56,False,3,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,amazon,54,54,False,0,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,youtube,48,48,False,'-2,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,walmart,37,37,False,3,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,target,23,23,False,12,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,facebook,20,20,False,5,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,gmail,20,20,False,5,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,nba,18,18,False,6,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,chatgpt,18,18,False,4,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,wordle,17,17,False,8,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,weather tomorrow,16,16,False,10,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,bears,15,15,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,translate,15,15,False,6,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,coach,13,13,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,calculator,13,13,False,5,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,christmas 2026,12,12,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,krillion,11,11,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,eagles,10,10,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,ups,9,9,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,starbucks,8,8,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,nfl games,8,8,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,packers,8,8,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,top,blooket,8,8,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,clint eastwood,1200,"'+1,200%",False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,stores open on christmas,1050,"'+1,050%",False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,santa tracker,950,'+950%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,bears vs bills,950,'+950%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,bills vs broncos,900,'+900%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,packers vs bears,850,'+850%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,shop holiday decor on sale,650,'+650%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,seahawks vs eagles,650,'+650%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,texans vs eagles,600,'+600%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,dune 3,550,'+550%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,restaurants open on christmas day,500,'+500%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,merry christmas,500,'+500%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,stores open on christmas day,500,'+500%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,rams vs seahawks,500,'+500%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,army navy game,500,'+500%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,frankie valli,450,'+450%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,christmas 2026,400,'+400%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,what stores are open on christmas,300,'+300%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,what is open on christmas day,300,'+300%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,merry christmas images,250,'+250%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,home alone,250,'+250%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,werewulf,250,'+250%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,harry potter tv series,200,'+200%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,grocery stores open on christmas,200,'+200%,False,,2026-10-27 2026-11-25,ok
+US,1m,2026-12-26T05:46:46Z,rising,places open on christmas day,170,'+170%,False,,2026-10-27 2026-11-25,ok
